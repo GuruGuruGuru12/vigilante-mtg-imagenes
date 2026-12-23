@@ -1,0 +1,35 @@
+Noticias semanales del Vigilante
+
+Suben en 7 días:
+Polymorph (MIR #82): US$8,99 → US$10,99 (+22%)
+Vigor (SLC #61): US$4,99 → US$5,99 (+20%)
+Voq, Torchbearer (TRC #278): US$4,99 → US$5,99 (+20%)
+
+Bajan en 7 días:
+K'Vort-Class Raider (TRC #350): US$4,99 → US$3,49 (−30%)
+U.S.S. Enterprise-C, Time-Tossed (TRC #362): US$4,49 → US$3,49 (−22%)
+Hallowed Fountain (TRK #286): US$11,99 → US$9,49 (−21%)
+
+Cambios de uso:
+Modern: Wear (+2,5 pts) · Malevolent Rumble (−3,1 pts)
+Premodern: Warmth (+10,4 pts) · Ray of Revelation (−12,3 pts)
+Commander: Blood Crypt (+0,2 pts) · Mana Drain (−0,2 pts)
+Pauper: Lembas (+0,8 pts) · Murmuring Mystic (−1,0 pts)
+Pioneer: Soul-Guide Lantern (+4,6 pts) · Boseiju, Who Endures (−5,7 pts)
+Standard: Strategic Betrayal (+2,6 pts) · Annul (−4,1 pts)
+Vintage: Dismember (+1,0 pts) · Black Lotus (−1,6 pts)
+Legacy: Cabal Therapy (+0,8 pts) · Boseiju, Who Endures (−0,9 pts)
+
+Meta:
+Modern: Boros Energy 10,9% (win rate 43,7%) · Tron 6,6% (win rate 47,7%)
+Pauper: Red Madness 10,6% (win rate 49,6%) · Dimir Faeries 8,2% (win rate 50,1%)
+Pioneer: Golgari Midrange 9,3% (win rate 50,0%) · Temur Lessons 9,2% (win rate 58,7%)
+Standard: 4c Control 10,9% (win rate 57,0%) · Jund Sacrifice 10,3% (win rate 55,1%)
+Vintage: Esper Lurrus Control 13,0% (win rate 53,3%) · Raker Shops 11,6% (win rate 56,6%)
+Legacy: Dimir Hogaak 10,9% (win rate 57,3%)
+
+Fuentes. Precios: Card Kingdom en dólares, por versión exacta y sin foil, vía MTGJSON. Uso: MTGTop8, MTGO y Melee, torneos de los últimos 30 días; Commander, EDHREC. Meta: MTGO y Melee, vía MTGODecklistCache, últimos 30 días.
+
+Vigilante MTG by High Market TCG is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+
+#mtgchile #magicthegathering #mtg #mtgfinance

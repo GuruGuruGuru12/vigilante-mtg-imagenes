@@ -1,0 +1,35 @@
+Noticias mensuales del Vigilante
+
+Suben en 30 días:
+Lin Sivvi, Defiant Hero (SLC #2000): US$1,49 → US$17,99 (+1107%)
+Federation Resupply (TRK #18): US$1,79 → US$5,99 (+235%)
+Death Is Irrelevant (TRK #102): US$7,99 → US$19,99 (+150%)
+
+Bajan en 30 días:
+Scotty, Chief Engineer (TRC #184): US$4,49 → US$1,29 (−71%)
+Rom and Leeta, Unlikely Pair (TRC #294): US$6,49 → US$2,29 (−65%)
+Own the Day (TRC #290): US$4,99 → US$1,79 (−64%)
+
+Cambios de uso:
+Modern: Wear (+2,5 pts) · Malevolent Rumble (−3,1 pts)
+Premodern: Red Elemental Blast (+12,0 pts) · Ray of Revelation (−12,8 pts)
+Commander: Blood Crypt (+0,3 pts) · Nissa, Leyline Tamer (−0,4 pts)
+Pauper: Lembas (+0,8 pts) · Murmuring Mystic (−1,0 pts)
+Pioneer: Soul-Guide Lantern (+4,6 pts) · Boseiju, Who Endures (−5,7 pts)
+Standard: Strategic Betrayal (+2,6 pts) · Annul (−4,1 pts)
+Vintage: Dismember (+1,0 pts) · Black Lotus (−1,6 pts)
+Legacy: Cabal Therapy (+0,8 pts) · Boseiju, Who Endures (−0,9 pts)
+
+Meta:
+Modern: Boros Energy 10,9% (win rate 43,7%) · Tron 6,6% (win rate 47,7%)
+Pauper: Red Madness 10,6% (win rate 49,6%) · Dimir Faeries 8,2% (win rate 50,1%)
+Pioneer: Golgari Midrange 9,3% (win rate 50,0%) · Temur Lessons 9,2% (win rate 58,7%)
+Standard: 4c Control 10,9% (win rate 57,0%) · Jund Sacrifice 10,3% (win rate 55,1%)
+Vintage: Esper Lurrus Control 13,0% (win rate 53,3%) · Raker Shops 11,6% (win rate 56,6%)
+Legacy: Dimir Hogaak 10,9% (win rate 57,3%)
+
+Fuentes. Precios: Card Kingdom en dólares, por versión exacta y sin foil, vía MTGJSON. Uso: MTGTop8, MTGO y Melee, torneos de los últimos 30 días; Commander, EDHREC. Meta: MTGO y Melee, vía MTGODecklistCache, últimos 30 días.
+
+Vigilante MTG by High Market TCG is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+
+#mtgchile #magicthegathering #mtg #mtgfinance
